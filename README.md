@@ -44,8 +44,9 @@ float; ImageJ converts back to the source type.
 
 ## Install
 
-Copy `Subtract_Background_Plus-0.1.2.jar` into ImageJ's `plugins/` folder and restart.
-It appears under **Plugins ▸ Background ▸ Subtract Background Plus**.
+1. Go to the [Releases](../../releases) page and download the latest `.jar` file.
+2. Copy the `.jar` into ImageJ/Fiji's `plugins/` folder and restart.
+3. It appears under **Plugins ▸ Background ▸ Subtract Background Plus**.
 
 ## Parameters
 
